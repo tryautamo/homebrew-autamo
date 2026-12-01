@@ -1,14 +1,14 @@
 class Autamo < Formula
   desc "Autamo - A Node.js application for git operations"
   homepage "https://autamo.ai"
-  version "0.98.0"
-  url "https://tap.autamo.ai/0.98.0/autamo-arm64"
-  sha256 "1114ee293b3bf4abd3686a54fd7e1b4e2468b3a2e3b30734fdd186220c063465"
+  version "0.98.1"
+  url "https://tap.autamo.ai/0.98.1/autamo-arm64"
+  sha256 "eeafaeac2ff18d919d561287c5266e936d6e23db2c7a1e49ca8e976ebe2c9600"
   license "MIT"
 
   on_arm do
-    url "https://tap.autamo.ai/0.98.0/autamo-arm64"
-    sha256 "1114ee293b3bf4abd3686a54fd7e1b4e2468b3a2e3b30734fdd186220c063465"
+    url "https://tap.autamo.ai/0.98.1/autamo-arm64"
+    sha256 "eeafaeac2ff18d919d561287c5266e936d6e23db2c7a1e49ca8e976ebe2c9600"
   end
 
   # on_intel do
